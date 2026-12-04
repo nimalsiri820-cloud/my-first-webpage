@@ -1,0 +1,9 @@
+style.css
+ta{
+   border-collapse: collapse;
+width:80%;}
+td,th
+   {border: 1px solid black;
+    height: 40px;
+	text-align: center;
+   vertical-align: middle;}
